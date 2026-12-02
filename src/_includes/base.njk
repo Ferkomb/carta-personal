@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>{{ title }}</title>
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+	<body>
+		<header>
+			<h1>{{ title }}</h1>
+			<a href="https://youtu.be/dXTUkNnfaFw?si=vzQxRHF7sqr85qht" target="blank">=> Escucha la canción</a>
+		</header>
+		<main>{{ content | safe }}</main>
+		<footer>
+			<p>Elaborado con <a href="https://www.11ty.dev/docs/">11ty</a> y <a href="https://github.com/Ferkomb">Ferkomb</a></p>
+			<p>Alojado en Github Pages</p>
+		</footer>
+	</body>
+</html>
